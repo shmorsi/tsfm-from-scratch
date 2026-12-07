@@ -1,4 +1,8 @@
-# tsfm
+# Probabilistic Time-Series Forecasting
+
+*TSFM — a foundation model built from scratch.*
+
+**Research focus:** distributional forecasting, benchmark integrity and uncertainty quantification. General forecasting performance is not evidence of investment alpha.
 
 **A time-series foundation model, written and pretrained from scratch.** A decoder-only transformer in plain PyTorch, pretrained on a pinned corpus and scored zero-shot on GIFT-Eval under a protocol tagged in git before the test split was opened.
 
